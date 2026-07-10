@@ -1,5 +1,5 @@
 from pydantic import BaseModel, field_validator
-
+# .github/workflows/dummy.yml
 
 class BookBase(BaseModel):
     title: str
